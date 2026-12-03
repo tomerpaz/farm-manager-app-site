@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 40" width="102" height="40" role="img" aria-label="FM">
+  <!-- Leaf: the app's logo leaf (src/icons/LogoLeaf.js, viewBox 107.87 x 95.95), vein included. -->
+  <g transform="translate(2 4.5) scale(0.33)">
+    <path fill="#fff" transform="translate(0.08 -0.25)"
+          d="M23.9,2.3C34.6-1.1,47.5-.3,62.4,4.9c14.5,5,26.3,12.8,35.3,23.4,15.7,19.7,9.5,45.9,5.1,61.9C95.7,73.6,78.3,45.4,37.6,29.9a2.09,2.09,0,0,0-1.5,3.9c30.1,11.5,46.7,30,55.3,43.5a89.54,89.54,0,0,1,9.3,18.9l-58-20C7.8,64.2-5.8,46.7,2.1,23.8,5.9,12.9,13.2,5.7,23.9,2.3"/>
+  </g>
+  <!-- F -->
+  <path fill="#fff" transform="translate(4 0)" d="M45 9 H62.5 V14.2 H51 V18.6 H60.5 V23.6 H51 V33 H45 Z"/>
+  <!-- M -->
+  <path fill="#fff" transform="translate(4 0)" d="M66 33 V9 H72 L79.5 21.5 L87 9 H93 V33 H87.2 V19.8 L81.2 29.6 H77.8 L71.8 19.8 V33 Z"/>
+</svg>
